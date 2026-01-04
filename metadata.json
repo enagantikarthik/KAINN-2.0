@@ -1,0 +1,7 @@
+{
+  "name": "KAIN - Your Empathetic AI Companion",
+  "description": "A calm, warm, and supportive AI companion designed for students and young professionals to manage stress through empathetic conversation and actionable micro-steps.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
